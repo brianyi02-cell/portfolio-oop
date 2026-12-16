@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="산업경영공학과 컴퓨터공학을 공부하는 이도훈의 학습 포트폴리오">
+  <title>이도훈 | Academic Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 이동</a>
+  <header class="header">
+    <nav class="wrap nav" aria-label="주 메뉴">
+      <a class="brand" href="#home">LDH<span>.</span> <small>PORTFOLIO</small></a>
+      <div class="nav-links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#oop">OOP</a></div>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section id="home" class="hero">
+      <div>
+        <p class="eyebrow"><span class="dot"></span> STUDENT PORTFOLIO · HUFS</p>
+        <h1>안녕하세요,<br><span>이도훈</span>입니다.</h1>
+        <p class="hero-major">Industrial &amp; Management Engineering<br>Computer Engineering</p>
+        <p class="intro">데이터 분석과 프로그래밍을 공부하며, 공학적 문제를 이해하고 해결하는 방법을 배우고 있습니다. 이곳은 전공 수업과 프로젝트에서 쌓아가는 경험을 정리한 공간입니다.</p>
+        <div class="actions"><a class="button primary" href="#projects">프로젝트 살펴보기 <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/brianyi02-cell">GitHub 프로필 <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <aside class="hero-card" aria-label="전공 소개">
+        <div class="monogram" aria-hidden="true">LDH<span>.</span></div>
+        <div class="hero-card-caption">TWO DISCIPLINES, ONE PERSPECTIVE</div>
+        <div class="major-row"><span>01 / ENGINEERING</span><strong>산업경영공학</strong><small>문제 분석 · 최적화 · 의사결정</small></div>
+        <div class="major-row"><span>02 / COMPUTING</span><strong>컴퓨터공학</strong><small>알고리즘 · 데이터 · 소프트웨어</small></div>
+      </aside>
+    </section>
+    <section id="about" class="section">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>나를 소개합니다.</h2></div>
+      <div class="about-grid">
+        <article class="panel"><p class="mini">EDUCATION</p><h3>한국외국어대학교</h3><p>글로벌캠퍼스 재학</p><dl><div><dt>주전공</dt><dd>산업경영공학</dd></div><div><dt>이중전공</dt><dd>컴퓨터공학</dd></div></dl></article>
+        <article class="panel"><p class="mini">INTERESTS</p><h3>공학과 컴퓨터의 연결</h3><p>산업경영공학에서 배우는 분석과 최적화, 컴퓨터공학에서 배우는 프로그래밍을 함께 활용하는 데 관심이 있습니다. 데이터 기반 의사결정과 문제 해결에 필요한 역량을 꾸준히 쌓고 있습니다.</p></article>
+      </div>
+    </section>
+    <section id="skills" class="section">
+      <div class="section-heading"><p class="eyebrow">02 / SKILLS &amp; LEARNING</p><h2>배우고 있는 기술</h2><p>수업 및 과제에서 접하거나 학습 중인 기술과 개념입니다.</p></div>
+      <div class="skills-grid">
+        <article class="panel"><p class="mini">01</p><h3>Programming</h3><div class="tags"><span>Python</span><span>SQL</span><span>Java (학습 중)</span><span>자료구조</span><span>알고리즘</span></div></article>
+        <article class="panel"><p class="mini">02</p><h3>Data &amp; AI</h3><div class="tags"><span>Pandas</span><span>Scikit-learn</span><span>PyTorch</span><span>기계학습</span><span>딥러닝</span></div></article>
+        <article class="panel"><p class="mini">03</p><h3>Engineering &amp; Tools</h3><div class="tags"><span>MySQL</span><span>ERD</span><span>최적화</span><span>GitHub (학습 중)</span></div></article>
+      </div>
+    </section>
+    <section id="projects" class="section">
+      <div class="section-heading"><p class="eyebrow">03 / ACADEMIC PROJECTS</p><h2>학업 프로젝트</h2><p>전공 수업에서 다뤘던 주요 프로젝트를 정리했습니다.</p></div>
+      <div class="search-toolbar">
+        <label for="project-search">프로젝트 검색</label>
+        <input id="project-search" type="search" placeholder="제목, 설명 또는 기술 (예: Python)">
+        <button id="reset-search" type="button">조건 초기화</button>
+      </div>
+      <div class="project-toolbar"><div id="filters" class="filters" role="group" aria-label="프로젝트 유형 필터"><button type="button" data-filter="all" aria-pressed="true">전체</button><button type="button" data-filter="data" aria-pressed="false">데이터 분석 · AI</button><button type="button" data-filter="coding" aria-pressed="false">프로그래밍 · DB</button></div><p id="project-count" class="count" aria-live="polite"></p></div>
+      <div id="project-list" class="project-grid"></div>
+      <noscript><p>프로젝트 목록을 표시하려면 JavaScript를 활성화해 주세요.</p></noscript>
+    </section>
+    <section id="oop" class="section">
+      <div class="section-heading"><p class="eyebrow">04 / OBJECT-ORIENTED PROGRAMMING</p><h2>이 페이지에 적용한 객체지향 설계</h2><p>기존 프로젝트 목록에 검색 기능을 추가하고, 데이터·검색 조건·화면 출력의 책임을 분리했습니다.</p></div>
+      <div class="oop-grid">
+        <article class="panel"><p class="mini">CHAPTER 01</p><h3>클래스와 객체</h3><p>프로젝트를 클래스의 인스턴스로 생성하여 각각의 제목, 설명, 기술 정보를 관리합니다.</p></article>
+        <article class="panel"><p class="mini">CHAPTER 02</p><h3>캡슐화와 불변조건</h3><p>private 필드로 프로젝트 정보와 검색 조건을 보호하고, 빈 제목·중복 등록·잘못된 유형을 거부합니다.</p></article>
+        <article class="panel"><p class="mini">CHAPTER 03</p><h3>객체 간 협력</h3><p>Controller가 SearchCriteria에 조건 변경을 요청하고, ProjectCatalog의 검색 결과를 ProjectView에 전달합니다.</p></article>
+        <article class="panel"><p class="mini">CHAPTER 04</p><h3>상속과 다형성</h3><p>분석 프로젝트와 코딩 프로젝트가 공통 클래스를 상속하고, 각 유형의 상세 설명 메서드를 재정의합니다.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><p>© 2026 이도훈 · Academic Portfolio</p><a href="#home">맨 위로 ↑</a></footer>
+</body>
+</html>
