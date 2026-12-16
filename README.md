@@ -77,3 +77,16 @@ Chromium에서 원본과 개선 HTML에 각각 CSS·JS를 직접 삽입하여 �
 
 또한 현재 구현은 별도의 데이터베이스나 영구 저장 기능을 사용하지 않기 때문에 페이지를 새로고침하면 검색 조건이 초기화되고 새로운 프로젝트 분야를 추가할 경우에도 관련 검증 규칙과 필터 버튼을 수정해야 한다는 한계가 있다.
 
+6. 실행 및 테스트 방법
+개선된 2차 포트폴리오는 HTML, CSS, JavaScript를 기반으로 구현하였으며 별도의 서버나 데이터베이스 없이 웹 브라우저에서 실행할 수 있도록 구성하였다.
+- 개선 전 포트폴리오(https://brianyi02-cell.github.io/portfolio-oop/before/index.html)
+- 개선 후 포트폴리오(https://brianyi02-cell.github.io/portfolio-oop)
+GitHub Pages를 통해 접속하거나 저장소의 파일을 다운로드한 후 index.html을 실행하여 기능을 확인할 수 있다.
+
+프로젝트 검색, 분야별 필터링, 검색 조건 초기화 등의 기능은 웹 페이지에서 직접 조작하여 확인할 수 있으며 중복 프로젝트 등록 방지 및 잘못된 요청에 대한 상태 유지 등은 브라우저 개발자 도구 또는 자동 테스트를 통해 확인할 수 있다.
+
+자동 테스트는 Python과 Playwright를 사용하여 구성하였으며 저장소를 다운로드한 후 해당 폴더에서 다음 명령어를 순서대로 실행하면 테스트를 재현할 수 있다.
+pip install playwright
+python -m playwright install chromium
+python test-browser.py
+테스트에 사용한 코드는 test-browser.py에 포함되어 있고 기존 테스트 실행 결과는 test-results.txt에서 확인할 수 있다.
